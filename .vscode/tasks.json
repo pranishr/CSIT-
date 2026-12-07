@@ -1,0 +1,11 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Open Active HTML in Live Server",
+            "type": "shell",
+            "command": "cmd.exe /c start \"\" \"http://localhost:5501/${fileBasename}\"",
+            "problemMatcher": []
+        }
+    ]
+}
